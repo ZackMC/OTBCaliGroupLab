@@ -32,7 +32,7 @@
      --lightBlue: #39ade4;
      --blue: #1580B2;
      --darkBlue: #11587a;
-     --thinBlackBorder: var(--thinBlackBorder);
+     --thinBlackBorder: solid black 2px;
  }
 
  * {
@@ -386,6 +386,7 @@
 
                  img {
                      width: 25%;
+                     max-width: 132px;
                  }
 
                  p {
